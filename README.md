@@ -8,65 +8,127 @@
 <center>
 <div id="badges">
   <a href="https://www.facebook.com/mdmusa143/">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
+    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://www.facebook.com/mdmusa143/">
-    <img src="https://img.shields.io/badge/Facebook-red?style=for-the-badge&logo=youtube&logoColor=white" alt="Facebook Badge"/>
+    <img src="https://img.shields.io/badge/Facebook-red?style=for-the-badge&logo=facebook&logoColor=white"/>
   </a>
   <a href="https://x.com/mdmusa143">
-    <img src="https://img.shields.io/badge/Twitter-blue?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter Badge"/>
+    <img src="https://img.shields.io/badge/Twitter-blue?style=for-the-badge&logo=twitter&logoColor=white"/>
   </a>
-
-
 </div>
 </center>
 
-
-<img src="https://komarev.com/ghpvc/?username=mrmusa24&style=flat-square&color=blue" alt=""/>
-<!--<h1>
-  hey there
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
-</h1>
-
-
-<div align="center">
-  <img src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="600" height="300"/>
-</div>
--->
+<img src="https://komarev.com/ghpvc/?username=mrmusa24&style=flat-square&color=blue"/>
 
 ---
 
-### :woman_technologist: About Me :
+## 👨‍💻 About Me :
 
-I am a  network engineer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> from Bangladesh.
+I am a **Network Engineer & System Administrator** from Bangladesh 🇧🇩  
 
-- :telescope: I’m working as a Software Engineer and contributing to frontend and backend for building web applications.
+- 🔭 Working on ISP Network Infrastructure  
+- 🌐 Managing BGP, VLAN, VRF, Routing & Switching  
+- ⚡ Handling GGC, FNA, CDN & BDIX Network  
+- 🛠️ Cisco, MikroTik, Linux Server Configuration  
+- 🔐 Network Security, Firewall & SSH Access  
+- ☁️ Cloudflare, AWS & Hosting Systems  
+- 📊 Monitoring & Troubleshooting Networks  
 
-- :seedling: Exploring Technical Content Writing.
+---
 
-- :zap: In my free time, I solve problems on GeeksforGeeks and read tech articles.
+## 🌐 Networking Expertise (A to Z)
 
-- :mailbox: How to reach me: +8801773677924
+### 🛠️ Network Vendors & Devices
+- ✔️ MikroTik (Routing, Firewall, Queue, BGP)
+- ✔️ Cisco (ASR 920, Routing & Switching)
+- ✔️ Juniper (BGP, Policy, Routing)
+- ✔️ Huawei (OLT, Switch)
+- ✔️ BDCOM (OLT & Access Network)
+- ✔️ VSOL (ONU/OLT Configuration)
+- ✔️ Other Managed Switches
+
+---
+
+### 🌍 Routing & ISP Technologies
+- ✔️ BGP (Upstream & Downstream ISP)
+- ✔️ IBGP / EBGP / Route Reflector
+- ✔️ Prefix Filtering & Route Policy
+- ✔️ Community Tagging (GGC, FNA, CDN, BDIX)
+- ✔️ IPv4 Routing & Advertisement
+- ✔️ Traffic Engineering
+
+---
+
+### 🧩 Network Architecture
+- ✔️ VRF (Multi Service Network)
+- ✔️ VLAN, QinQ
+- ✔️ LACP / Port Channel
+- ✔️ Core, Distribution & Access Design
+- ✔️ Redundancy & Failover
+
+---
+
+### 🚀 CDN & IX Integration
+- ✔️ Google GGC Setup
+- ✔️ Facebook FNA
+- ✔️ CDN Routing Optimization
+- ✔️ BDIX Peering
+
+---
+
+### 🔐 Security & Access Control
+- ✔️ Firewall (MikroTik / Cisco)
+- ✔️ SSH Secure Access
+- ✔️ ACL Filtering
+- ✔️ Basic DDoS Protection
+
+---
+
+### 🖥️ System & Server
+- ✔️ Linux (Ubuntu)
+- ✔️ Nginx Web Server
+- ✔️ Docker
+- ✔️ Cloudflare DNS
+- ✔️ AWS
+
+---
+
+### 📊 Monitoring & Troubleshooting
+- ✔️ Uptime Kuma Monitoring
+- ✔️ Latency / Packet Loss Fix
+- ✔️ Traffic Analysis
+- ✔️ Interface Drop Issue Fix
+
+---
+
+## 🧰 Tools & Technologies :
 
 <div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/ubuntu/ubuntu-original.svg" title="ubuntu" alt="ubuntu" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/ssh/ssh-original-wordmark.svg" title="ssh" alt="ssh" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/nginx/nginx-original.svg" title="nginx" alt="nginx" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/linux/linux-original.svg" title="linux " alt="linux " width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-original-wordmark.svg" title="docker" alt="docker" width="40" height="40"/>&nbsp;
-  <img src="https://uptime.kuma.pet/img/icon.svg" title="uptime" alt="uptime " width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/cloudflare/cloudflare-original-wordmark.svg"  title="cloudflare" alt="cloudflare" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/filezilla/filezilla-original-wordmark.svg" title="filezilla" alt="filezilla" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/putty/putty-original.svg" title="putty" alt="putty" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/wordpress/wordpress-original.svg" title="wordpress"  alt="wordpress" width="40" height="40"/>&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08/icons/proxmox/proxmox-original.svg" title="proxmox"  alt="proxmox" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original-wordmark.svg" title="NodeJS" alt="NodeJS" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" title="AWS" alt="AWS" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" **alt="Git" width="40" height="40"/>
+  <img src="https://github.com/devicons/devicon/blob/master/icons/ubuntu/ubuntu-original.svg" width="40"/>
+  <img src="https://github.com/devicons/devicon/blob/master/icons/linux/linux-original.svg" width="40"/>
+  <img src="https://github.com/devicons/devicon/blob/master/icons/nginx/nginx-original.svg" width="40"/>
+  <img src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-original-wordmark.svg" width="40"/>
+  <img src="https://github.com/devicons/devicon/blob/master/icons/cloudflare/cloudflare-original-wordmark.svg" width="40"/>
+  <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" width="40"/>
+  <img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original-wordmark.svg" width="40"/>
+  <img src="https://github.com/devicons/devicon/blob/master/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="40"/>
 </div>
-
 
 ---
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=anuraghazra&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage)
+## 📊 GitHub Stats :
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mrmusa24&show_icons=true&theme=dark)
+
+---
+
+## 📫 Contact Me :
+
+- 📞 Phone: +8801773677924  
+- 🌐 Facebook: https://www.facebook.com/mdmusa143  
+- 🐦 Twitter: https://x.com/mdmusa143  
+
+---
+
+⭐ *ISP Network Engineer | BGP Specialist | Network Problem Solver*
