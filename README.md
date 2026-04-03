@@ -61,7 +61,7 @@ I am a **Network Engineer & System Administrator** from Bangladesh 🇧🇩
 ---
 
 ### 🧩 Network Architecture
-- ✔️ VRF (Multi Service Network)
+- ✔️ VRF (Multi-Service Network)
 - ✔️ VLAN, QinQ
 - ✔️ LACP / Port Channel
 - ✔️ Core, Distribution & Access Design
@@ -91,11 +91,16 @@ I am a **Network Engineer & System Administrator** from Bangladesh 🇧🇩
 - ✔️ Docker
 - ✔️ Cloudflare DNS
 - ✔️ AWS
+- ✔️ Http Lancache
+- ✔️ DNS Server
+  
 
 ---
 
 ### 📊 Monitoring & Troubleshooting
 - ✔️ Uptime Kuma Monitoring
+-  ✔️ Cacti Monitoring
+- ✔️ LibreNMS  Monitoring
 - ✔️ Latency / Packet Loss Fix
 - ✔️ Traffic Analysis
 - ✔️ Interface Drop Issue Fix
