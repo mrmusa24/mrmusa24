@@ -55,7 +55,7 @@ I am a **Network Engineer & System Administrator** from Bangladesh 🇧🇩
 - ✔️ IBGP / EBGP / Route Reflector
 - ✔️ Prefix Filtering & Route Policy
 - ✔️ Community Tagging (GGC, FNA, CDN, BDIX)
-- ✔️ IPv4 Routing & Advertisement
+- ✔️ IPv4 & IPv6 Routing & Advertisement
 - ✔️ Traffic Engineering
 
 ---
