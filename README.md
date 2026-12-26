@@ -91,8 +91,13 @@ I am a **Network Engineer & System Administrator** from Bangladesh 🇧🇩
 - ✔️ Docker
 - ✔️ Cloudflare DNS
 - ✔️ AWS
-- ✔️ Http Lancache
+- ✔️ HTTP Lancache
 - ✔️ DNS Server
+- ✔️ LOG Server
+- ✔️ IPTV SERVER
+- ✔️ IP PBX SERVER
+- ✔️ MONITORING SERVER
+  
   
 
 ---
